@@ -62,6 +62,26 @@ h3{
     transform: translateX(-50%);
 }
 
+.BACK{
+    background-color: #547F6B;
+    color: black;
+    height: 20px;
+    width: 90px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 30px;
+    font-family: 'Jersey 10', sans-serif;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative; 
+    bottom: 600px;
+    left: 90%;
+}
+
 .recent-reviews{
     gap: 20px;
     width: 280px;
